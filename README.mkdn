@@ -397,7 +397,7 @@ welcome!
 
 # AUTHOR
 
-Moshe Kamensky <kamensky@cpan.org>
+Moshe Kamensky <moshe.kamensky@gmail.com>
 
 # COPYRIGHT AND LICENSE
 

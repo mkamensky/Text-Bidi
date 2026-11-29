@@ -1,5 +1,7 @@
 Revision history for Perl module Text::Bidi
 {{$NEXT}}
+
+3.04      2026-11-29 09:56:17+02:00 Asia/Jerusalem
         * Reduce Unicode conformance test runtime and TAP output by formatting
           detailed diagnostics only when an assertion fails.
 
